@@ -24,7 +24,7 @@ TAU-Agent is an agentic AI framework for understanding complex traffic anomalies
 
 TAU-Agent achieved top-tier performance in the AI City Challenge 2026 and demonstrates strong generalization across multiple transportation video-understanding benchmarks.
 
-The accompanying paper and citation details will be added when they are available.
+The accompanying paper is available on [arXiv](https://arxiv.org/abs/2608.25935).
 
 ---
 
@@ -214,7 +214,19 @@ python eval/make_psi_submission.py \
 
 ## Citation
 
-Citation information will be added when the paper is released.
+If you use TAU-Agent in your research, please cite:
+
+```bibtex
+@misc{lin2026tauagentagenticretrievalaugmentedframework,
+  title={TAU-Agent: An Agentic Retrieval-Augmented Framework for Traffic Anomaly Understanding},
+  author={Yuqiang Lin and Yan Shi and Sam Lockyer and Harish Tayyar Madabushi and Adrian Evans and Wenbin Li and Yinhai Wang and Nic Zhang},
+  year={2026},
+  eprint={2608.25935},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2608.25935},
+}
+```
 
 ## License
 
